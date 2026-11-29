@@ -6,4 +6,4 @@
 
 ## Матеріали
 
-WIP
+1. [Python](./python/README.md)
