@@ -1,15 +1,18 @@
-Тренди GitHub #0: десктопний draw-io, покращення зображень з ШІ, безкоштовні ресурси для розробників
+Як навчатися junior розробникам в еру AI і що таке Taste & Judgement і чому це важливо
 
-🙋‍♂️ Всім привіт, dolgachio: https://github.com/dolgachio на звʼязку. Я цікавлюсь опен-сорсом і веду канал Open Source UA 🇺🇦: https://t.me/opensourceua.
+🤔 Що вчити? Де вчити? Як вчити, якщо ти тільки починаєш карьєру розробника програмного забезпечення? Раніше це було очевидно і зрозуміло, але після широког розповсюдження ШІ в розробці, питань більше ніж відповідей. 
 
-👾 Періодично я переглядаю [тренди `GitHub`](https://github.com/trending) і відбираю найцікавіші проєкти, щоб розповісти про них.
+В цьому відео ми спробуємо відповісті на ці і інші питання проаналізувавши статтю від легендарного розробника Едді Османі "Earning taste and judgment" https://addyosmani.com/blog/earning-judgment/
 
-00:25 ✏️ drawio-desktop: https://github.com/jgraph/drawio-desktop
-02:56 🧩 type-challenges: https://github.com/type-challenges/type-challenges
-04:02 🖼️ upscayl: https://github.com/upscayl/upscayl
-06:06 🧹 clean-code-javascript: https://github.com/ryanmcdermott/clean-code-javascript
-07:09 🐐 WebGoat https://github.com/WebGoat/WebGoat
-08:16 🔔 project-toast: https://github.com/joy-of-react/project-toast
-09:39 🎁 free-for-dev: https://github.com/ripienaar/free-for-dev
+01:27 Хто такий Едді Османі?
+02:36 Про що стаття "Earning taste and judgment"
+04:14 1. Читати коду більше ніж генеруєте
+06:11 2. Вести лог роботи з ШІ
+07:13 3. Зробіть кілька складних задач і зробіть їх руками
+09:05 4. Глибоко розберіться з системою, над якою працюєте
+11:00 5. Розвивайте навички постановки задачі і оцінки результату окремо
+11:46 6. Побудуйте систему перевірки результатів роботи ШІ
+13:37 7. Калібруйте автономність ШІ в залежності від задачі
+16:21 Бонус: T-shaped Engineer & Build In Public
 
 Якщо вас так само, як і мене, цікавить опен-сорс і все, що з ним повʼязано, приєднуйтеся до каналу Open Source UA 🇺🇦: https://t.me/opensourceua у Телеграмі.
