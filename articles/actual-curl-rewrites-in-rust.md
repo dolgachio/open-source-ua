@@ -1,6 +1,10 @@
 # Actual curl rewrites in rust
 
-[November 17, 2026](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/) [Daniel Stenberg](https://daniel.haxx.se/blog/author/daniel/) [27 Comments](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/#comments) 
+Вашій увазі пропонується переклад статті [Actual curl rewrites in rust](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust) авторства творця curl Daniel Stenberg. Автор **надав дозвіл на публікацію перекладу** [в коментарях до оригінальної статті](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/#comments). Переклад підготовлений [dolgachio](https://github.com/dolgachio) для спільноти [Open Source UA 🇺🇦](https://t.me/opensourceua).
+
+[November 17, 2026](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/) [Daniel Stenberg](https://daniel.haxx.se/blog/author/daniel/) [27 Comments](https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/#comments)
+
+---
 
 For a long time we have received repeated requests for, or questions about, a curl rewrite in rust. Often as a joke, but also seriously.
 
